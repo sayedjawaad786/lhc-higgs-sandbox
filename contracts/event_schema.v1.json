@@ -1,0 +1,120 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "CollisionEventV1",
+    "type": "object",
+    "required": [
+        "event_id",
+        "dataset_release",
+        "channel",
+        "m4l_gev",
+        "pair_masses_gev",
+        "anomaly_score",
+        "is_anomaly",
+        "is_higgs_window",
+        "tracks"
+    ],
+    "properties": {
+        "event_id": {
+            "type": "string"
+        },
+        "dataset_release": {
+            "type": "string"
+        },
+        "channel": {
+            "type": "string",
+            "enum": [
+                "4e",
+                "4mu",
+                "2e2mu"
+            ]
+        },
+        "m4l_gev": {
+            "type": "number"
+        },
+        "pair_masses_gev": {
+            "type": "array",
+            "items": {
+                "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+        },
+        "anomaly_score": {
+            "type": "number"
+        },
+        "is_anomaly": {
+            "type": "boolean"
+        },
+        "is_higgs_window": {
+            "type": "boolean"
+        },
+        "tracks": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "items": {
+                "type": "object",
+                "required": [
+                    "track_id",
+                    "pdg_id",
+                    "particle",
+                    "charge",
+                    "pt_gev",
+                    "eta",
+                    "phi",
+                    "energy_gev",
+                    "px",
+                    "py",
+                    "pz"
+                ],
+                "properties": {
+                    "track_id": {
+                        "type": "integer"
+                    },
+                    "pdg_id": {
+                        "type": "integer",
+                        "enum": [
+                            11,
+                            13
+                        ]
+                    },
+                    "particle": {
+                        "type": "string",
+                        "enum": [
+                            "electron",
+                            "muon"
+                        ]
+                    },
+                    "charge": {
+                        "type": "integer",
+                        "enum": [
+                            -1,
+                            1
+                        ]
+                    },
+                    "pt_gev": {
+                        "type": "number"
+                    },
+                    "eta": {
+                        "type": "number"
+                    },
+                    "phi": {
+                        "type": "number"
+                    },
+                    "energy_gev": {
+                        "type": "number"
+                    },
+                    "px": {
+                        "type": "number"
+                    },
+                    "py": {
+                        "type": "number"
+                    },
+                    "pz": {
+                        "type": "number"
+                    }
+                }
+            }
+        }
+    }
+}

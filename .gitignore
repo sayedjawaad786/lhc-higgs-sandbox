@@ -1,0 +1,11 @@
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+.env*
+data/raw/*
+data/processed/*
+!data/processed/sample_1_event.json
+!data/processed/events_cache.json

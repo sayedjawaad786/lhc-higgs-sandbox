@@ -1,0 +1,6 @@
+pyproject.toml
+lhc_higgs_backend.egg-info/PKG-INFO
+lhc_higgs_backend.egg-info/SOURCES.txt
+lhc_higgs_backend.egg-info/dependency_links.txt
+lhc_higgs_backend.egg-info/requires.txt
+lhc_higgs_backend.egg-info/top_level.txt

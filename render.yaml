@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: lhc-higgs-sandbox
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: EVENTS_CACHE_PATH
+        value: /app/data/processed/events_cache.json
+      - key: FRONTEND_DIST_DIR
+        value: /app/frontend/dist
